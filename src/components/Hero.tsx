@@ -22,9 +22,9 @@ export function Hero({ profile, totalWorks, onOpenEditor }: HeroProps) {
               </div>
 
               <h1
-                className="font-display font-normal tracking-tight text-zinc-50 leading-[1.04]"
+                className="font-display font-normal tracking-tight text-zinc-50 leading-[1.12]"
                 style={{
-                  fontSize: 'clamp(2.65rem, 4.8vw, 4.35rem)',
+                  fontSize: 'clamp(2.1rem, 3.5vw, 3.2rem)',
                   textWrap: 'balance',
                 }}
               >
