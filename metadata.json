@@ -1,0 +1,8 @@
+{
+  "name": "Valeria Mendoza — Portafolio Fotográfico",
+  "description": "Portafolio profesional de fotografía editorial, documental, retrato y arquitectura.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
